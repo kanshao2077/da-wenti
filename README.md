@@ -1,5 +1,7 @@
 # 大问题
 
+项目地址：https://github.com/kanshao2077/da-wenti
+
 一个“好奇心日记”工具，用来记录每天的问题、答案、追问和思考。
 
 它不是纯静态网页，而是 Next.js 全栈应用：前端页面之外，还包含 `/api/*` 服务端接口、Supabase 数据读写，以及 Coze 相关的搜索和 LLM 能力。
